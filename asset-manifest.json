@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Tourism-in-India/static/css/main.d82f5ba3.css",
+    "main.js": "/Tourism-in-India/static/js/main.b56c032c.js",
+    "index.html": "/Tourism-in-India/index.html",
+    "main.d82f5ba3.css.map": "/Tourism-in-India/static/css/main.d82f5ba3.css.map",
+    "main.b56c032c.js.map": "/Tourism-in-India/static/js/main.b56c032c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d82f5ba3.css",
+    "static/js/main.b56c032c.js"
+  ]
+}
